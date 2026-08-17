@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Giới Thiệu Cá Nhân</title>
+</head>
+<body>
+    <header>
+        <h1>Trang Web Giới Thiệu Cá Nhân</h1>
+        <h2>Thông Tin Cá Nhân</h2>
+        <p>
+            Xin chào! Tôi tên là <strong>Nguyễn Quý Nhân</strong>. 
+            Hiện tại tôi là <b>sinh viên</b> ngành <i>Công nghệ thông tin</i>. 
+            <small>(Trang web này được xây dựng để hoàn thành bài tập HTML)</small>.
+        </p>
+        <p>
+            Địa chỉ liên hệ: <span>Đại Thanh, Hà Nội, Việt Nam</span>. 
+            Mục tiêu nghề nghiệp: <u>Trở thành một Lập trình viên mobile chuyên nghiệp</u>.
+        </p>
+        <p>Số điện thoại: 0398 591 199</p>
+    </header>
+
+    <hr>
+    <section>
+        <h2>Phương Tiện và Truyền Thông</h2>
+        
+        <h3>Ảnh đại diện</h3>
+        <img src="image/quynhan.png" alt="Ảnh đại diện" width="200" height="300">
+
+
+        <!-- Sửa phần Tiêu đề để phủ đủ h5, h6 -->
+    <h5>Âm thanh giới thiệu</h5>
+    <audio controls>
+        <source src="assets/chao_meme.mp3" type="audio/mpeg">
+    </audio>
+
+    <h5>Video minh họa</h5>
+    <video width="320" height="240" controls>
+        <source src="assets/xin_chao.mp4" type="video/mp4">
+    </video>
+    <h6>(Lưu ý: Video có dung lượng nhẹ để tối ưu tải trang)</h6>
+        <h3>Khung vẽ Canvas</h3>
+        <br>
+        <canvas id="myCanvas" width="200" height="50"></canvas>
+        <script>
+            var c = document.getElementById("myCanvas");
+            var ctx = c.getContext("2d");
+            ctx.font = "16px Arial";
+            ctx.fillText("Xin chào Canvas!", 30, 30);
+        </script>
+
+        <h3>Liên kết ngoài</h3>
+        <p>Ghé thăm trang web code: <a href="https://github.com/quyynhann1" target="_blank" rel="noopener noreferrer">My GitHub</a></p>
+    </section>
+ 
+    <hr>
+    <section>
+        <h2>Sở Thích và Kỹ Năng</h2>
+
+        <p><b>Danh sách sở thích (Unordered List):</b></p>
+        <ul>
+            <li>Lập trình web</li>
+            <li>Đọc sách công nghệ</li>
+            <li>Chơi thể thao</li>
+            <li>Chơi game</li>
+        </ul>
+
+        <p><b>Danh sách kỹ năng ưu tiên:</b></p>
+        <ol>
+            <li>Lập trình hướng đối tượng</li>
+            <li>Lập trình web cơ bản</li>
+            <li>Tư duy logic & Giải quyết vấn đề</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Thời Khóa Biểu Học Tập</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Thứ</th>
+                    <th>Buổi Sáng (07:00 - 12:00)</th>
+                    <th>Buổi Chiều (12:00 - 18:00)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Thứ 2</td>
+                    <td>
+                        Triết học Mác - Lênin (07:00 - 09:50)<br>
+                        Toán rời rạc 1 (10:00 - 11:50)
+                    </td>
+                    <td>Tự học / Nghỉ ngơi</td>
+                </tr>
+                <tr>
+                    <td>Thứ 3</td>
+                    <td>Tiếng Anh Course 2 (07:00 - 10:50)</td>
+                    <td>Tự học / Nghỉ ngơi</td>
+                </tr>
+                <tr>
+                    <td>Thứ 4 (19)</td>
+                    <td>Nghỉ</td>
+                    <td>Nghỉ</td>
+                </tr>
+                <tr>
+                    <td>Thứ 5</td>
+                    <td>Lập trình hướng đối tượng (07:00 - 09:50)</td>
+                    <td>Lập trình Web (10:00 - 12:50)</td>
+                </tr>
+                <tr>
+                    <td>Thứ 6</td>
+                    <td>Nghỉ</td>
+                    <td>Kỹ năng đổi mới sáng tạo (12:30 - 14:20)</td>
+                </tr>
+                <tr>
+                    <td>Thứ 7</td>
+                    <td>Nghỉ</td>
+                    <td>Tự học</td>
+                </tr>
+                <tr>
+                    <td>Chủ Nhật</td>
+                    <td>Tự học</td>
+                    <td>Nghỉ</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <hr>
+
+    <section>
+        <h2>Biểu Mẫu Liên Hệ</h2>
+        <form action="#" method="post">
+            <p>
+                <label for="fullname">Họ và tên:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên..." required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Nhập địa chỉ email..." required>
+            </p>
+
+            <p>
+                <label for="topic">Lựa chọn mục đích liên hệ:</label><br>
+                <select id="topic" name="topic">
+                    <option value="job">Hợp tác công việc</option>
+                    <option value="study">Trao đổi học tập</option>
+                    <option value="other">Mục đích khác</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Nội dung tin nhắn:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" placeholder="Nhập nội dung ở đây..."></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Gửi tin nhắn</button>
+            </p>
+        </form>
+    </section>
+  <!-- Thêm Footer cuối trang -->
+    <footer>
+        <p><small>&copy; 2026 Nguyễn Quý Nhân. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
